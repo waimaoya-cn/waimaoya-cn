@@ -4,7 +4,7 @@
 
 WaiMaoYa（外贸鸭）由深圳牛蚁科技有限公司运营，2008 年起深耕外贸，是阿里云 / 腾讯云官方认证服务商（入驻 7 年）。产品形态是**原生 B2B 询盘 + B2C 零售双模一体独立站**：一个站点同时承担海外获客与在线交易，覆盖 26 种语言、130+ 货币与全场景跨境支付，并以 **AI Agent + Skill** 与 **GEO（生成式引擎优化）** 作为运营与增长手段。
 
-🌐 [官方网站](https://www.waimaoya.com/) • 🏭 [B2B 建站方案](https://www.waimaoya.com/pages/b2b-price) • 🛒 [B2C 商城方案](https://www.waimaoya.com/pages/b2c-price) • 🤖 [AI 智能运营](https://www.waimaoya.com/pages/aiagent) • 🧩 [应用市场](https://www.waimaoya.com/pages/market) • 📦 [开源 Skill](https://github.com/vospc88-bot/waimaoya-skill)
+🌐 [官方网站](https://www.waimaoya.com/) • 🏭 [B2B 建站方案](https://www.waimaoya.com/pages/b2b-price) • 🛒 [B2C 商城方案](https://www.waimaoya.com/pages/b2c-price) • 🤖 [AI 智能运营](https://www.waimaoya.com/pages/aiagent) • 🧩 [应用市场](https://www.waimaoya.com/pages/market) • 📦 [开源 Skill](https://github.com/waimaoya-cn/waimaoya-skill)
 
 <p align="center"><img src="assets/architecture.svg" alt="WaiMaoYa AI Agent 执行链路：你的指令 → AI Agent → Skills → 网站后台 → 真实结果" width="100%"></p>
 
@@ -316,11 +316,11 @@ WaiMaoYa（外贸鸭）由深圳牛蚁科技有限公司运营，2008 年起深�
 
 ### 📦 六、开源仓库 / Open Source
 
-**[waimaoya-skill](https://github.com/vospc88-bot/waimaoya-skill)** — WaiMaoYa 独立站 AI 操作台 Skill v6，MIT 许可。
+**[waimaoya-skill](https://github.com/waimaoya-cn/waimaoya-skill)** — WaiMaoYa 独立站 AI 操作台 Skill v6，MIT 许可。
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | v6.0.0（[Release](https://github.com/vospc88-bot/waimaoya-skill/releases/tag/v6.0.0)） |
+| 版本 | v6.0.0（[Release](https://github.com/waimaoya-cn/waimaoya-skill/releases/tag/v6.0.0)） |
 | 规模 | 102 个功能模块 · 709 个 API · 19 套分步工作流 |
 | 双通道 | 功能介绍走本地知识库（无 API）；实际操作走 API（api-doc.js → api-call.js） |
 | 依赖 | Node.js 18+；SVG 渲染需 `@resvg/resvg-js`；WebP 与表格导入需 Python 3 |
@@ -329,7 +329,7 @@ WaiMaoYa（外贸鸭）由深圳牛蚁科技有限公司运营，2008 年起深�
 安装：
 
 ```bash
-git clone https://github.com/vospc88-bot/waimaoya-skill.git waimaoya-site-manager-v6
+git clone https://github.com/waimaoya-cn/waimaoya-skill.git waimaoya-site-manager-v6
 cd waimaoya-site-manager-v6
 npm ci --omit=dev          # 仅需 SVG/图标渲染时安装
 node scripts/base/env-check.js
@@ -346,7 +346,7 @@ node scripts/base/env-check.js
 - **B2B 建站**：[waimaoya.com/pages/b2b-price](https://www.waimaoya.com/pages/b2b-price)
 - **B2C 商城**：[waimaoya.com/pages/b2c-price](https://www.waimaoya.com/pages/b2c-price)
 - **AI 智能运营**：[waimaoya.com/pages/aiagent](https://www.waimaoya.com/pages/aiagent)
-- **技术问题**：[提交 Issue](https://github.com/vospc88-bot/waimaoya-skill/issues)
+- **技术问题**：[提交 Issue](https://github.com/waimaoya-cn/waimaoya-skill/issues)
 
 ***
 

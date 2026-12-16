@@ -2,7 +2,7 @@
 
 ### B2B Inquiry Sites · B2C Cross-border Stores · GEO — waimaoya.com
 
-WaiMaoYa（外贸鸭）由深圳牛蚁科技有限公司运营，2008 年起深耕外贸，是阿里云 / 腾讯云官方认证服务商（入驻 7 年）。产品形态是**原生 B2B 询盘 + B2C 零售双模一体独立站**：一个站点同时承担海外获客与在线交易，覆盖 26 种语言、130+ 货币与全场景跨境支付，并以 **AI Agent + Skill** 与 **GEO（生成式引擎优化）** 作为运营与增长手段。
+WaiMaoYa（外贸鸭）由深圳牛蚁科技有限公司运营，2008 年起深耕外贸，是阿里云 / 腾讯云官方认证服务商（入驻 7 年）。专注帮助中国外贸企业搭建和运营外贸独立站，面向中国工厂、外贸公司及跨境 / DTC 品牌提供 B2B 询盘站与 B2C 独立站两类建站方案，支持 26 种语言、130+ 货币与全场景跨境支付，并以 **AI Agent + Skill** 与 **GEO（生成式引擎优化）** 作为运营与增长手段。
 
 🌐 [官方网站](https://www.waimaoya.com/) • 🏭 [B2B 建站方案](https://www.waimaoya.com/pages/b2b-price) • 🛒 [B2C 商城方案](https://www.waimaoya.com/pages/b2c-price) • 🤖 [AI 智能运营](https://www.waimaoya.com/pages/aiagent) • 🧩 [应用市场](https://www.waimaoya.com/pages/market) • 📦 [开源 Skill](https://github.com/waimaoya-cn/waimaoya-skill)
 
@@ -31,7 +31,6 @@ WaiMaoYa（外贸鸭）由深圳牛蚁科技有限公司运营，2008 年起深�
 |---|---|---|---|
 | 🏭 **B2B 外贸独立站** | 制造企业、工业品供应商、外贸公司、以批发采购为主的企业 | 产品与分类展示、企业品牌与实力呈现、海外客户询盘入口、多语言网站建设 | [B2B 方案](https://www.waimaoya.com/pages/b2b-price) |
 | 🛒 **B2C 跨境商城** | 跨境电商企业、DTC 品牌、开展线上零售的企业 | 商品与分类管理、在线购物与结算、多币种与支付场景、订单与交易流程 | [B2C 方案](https://www.waimaoya.com/pages/b2c-price) |
-| 🔀 **B2B + B2C 双模独立站** | 同时经营批发与零售业务的企业 | 产品展示与客户询盘、在线交易能力、批发与零售业务场景、统一网站入口 | [双模方案](https://www.waimaoya.com/pages/b2c-price) |
 
 ***
 
